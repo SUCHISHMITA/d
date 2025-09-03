@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cascading Example</title>
+  <style>
+    /* General style for all paragraphs */
+    p {
+      color: blue;
+      font-size: 18px;
+    }
+
+    /* More specific: paragraphs inside .highlight */
+    .highlight p {
+      color: green;
+    }
+
+    /* Last rule wins: ID has highest priority */
+    #special {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <p>This paragraph is styled by the first rule (blue).</p>
+
+  <div class="highlight">
+    <p>This paragraph is inside .highlight, so it’s green.</p>
+  </div>
+
+  <p id="special">This paragraph has an ID, so it overrides and turns red.</p>
+</body>
+</html>
